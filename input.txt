@@ -1,0 +1,2 @@
+Hello, this is my input file.
+Python will read this and modify it.
